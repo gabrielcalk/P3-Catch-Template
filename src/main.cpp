@@ -20,6 +20,6 @@ int main() {
         getline(cin, command);
 
         // parse your commands however you see fit
-        compass.ParseCommand(command);
+        cout << compass.ParseCommand(command);
     }
 }
